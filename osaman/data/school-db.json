@@ -1,0 +1,253 @@
+{
+  "settings": {
+    "schoolName": "Ghana Schools",
+    "headmasterName": "Mr. Samuel Boateng",
+    "headmasterPhone": "024 555 0199",
+    "headmasterMomoNumber": "024 555 0199",
+    "momoNetwork": "MTN MoMo",
+    "currency": "GHS",
+    "schedule": {
+      "schoolStart": "07:45",
+      "firstBreak": "09:30",
+      "secondBreak": "12:00",
+      "closeTime": "14:30"
+    }
+  },
+  "workers": [
+    {
+      "id": "wrk_1",
+      "name": "Kwame Mensah",
+      "role": "Teacher",
+      "subjectOrDept": "Mathematics & Science",
+      "phone": "024 318 4401",
+      "monthlySalary": 3200,
+      "amountPaid": 1200,
+      "billBalance": 2000,
+      "lastPaidAt": "2026-11-26T12:27:37.743Z",
+      "paymentHistory": [
+        {
+          "id": "pay_seed_1",
+          "amount": 1200,
+          "date": "2026-11-26T12:27:37.743Z",
+          "note": "Mid-month advance transfer",
+          "paidBy": "Mr. Samuel Boateng"
+        }
+      ]
+    },
+    {
+      "id": "wrk_2",
+      "name": "Abena Osei",
+      "role": "Teacher",
+      "subjectOrDept": "English & Literature",
+      "phone": "055 219 8832",
+      "monthlySalary": 2950,
+      "amountPaid": 2950,
+      "billBalance": 0,
+      "lastPaidAt": "2026-11-26T12:27:37.743Z",
+      "paymentHistory": [
+        {
+          "id": "pay_seed_2",
+          "amount": 2950,
+          "date": "2026-11-26T12:27:37.743Z",
+          "note": "Full monthly salary settlement",
+          "paidBy": "Mr. Samuel Boateng"
+        }
+      ]
+    },
+    {
+      "id": "wrk_3",
+      "name": "Daniel Appiah",
+      "role": "Teacher",
+      "subjectOrDept": "ICT & Social Studies",
+      "phone": "020 774 1920",
+      "monthlySalary": 2800,
+      "amountPaid": 800,
+      "billBalance": 2000,
+      "lastPaidAt": "2026-11-26T12:27:37.743Z",
+      "paymentHistory": [
+        {
+          "id": "pay_seed_3",
+          "amount": 800,
+          "date": "2026-11-26T12:27:37.743Z",
+          "note": "First salary installment",
+          "paidBy": "Mr. Samuel Boateng"
+        }
+      ]
+    },
+    {
+      "id": "wrk_4",
+      "name": "Grace Tetteh",
+      "role": "Admin Staff",
+      "subjectOrDept": "Admissions & Records",
+      "phone": "024 902 5541",
+      "monthlySalary": 2200,
+      "amountPaid": 1000,
+      "billBalance": 1200,
+      "lastPaidAt": "2026-11-26T12:27:37.743Z",
+      "paymentHistory": [
+        {
+          "id": "pay_seed_4",
+          "amount": 1000,
+          "date": "2026-11-26T12:27:37.743Z",
+          "note": "Part salary payment",
+          "paidBy": "Mr. Samuel Boateng"
+        }
+      ]
+    }
+  ],
+  "students": [
+    {
+      "id": "stu_1",
+      "name": "Kofi Owusu",
+      "gradeClass": "Basic 6A",
+      "parentName": "Mrs. Akosua Owusu",
+      "parentPhone": "024 612 3309",
+      "totalFees": 1500,
+      "feesPaid": 1000,
+      "feeBalance": 500,
+      "enrolledAt": "2026-11-26T12:27:37.743Z",
+      "documents": [
+        {
+          "id": "doc_stu_1",
+          "title": "Parent Ghana Card Verification",
+          "docType": "Parent ID",
+          "fileName": "akosua_owusu_id_summary.txt",
+          "mimeType": "text/plain",
+          "sizeBytes": 184,
+          "uploadedAt": "2026-11-26T12:27:37.743Z",
+          "dataUrl": "data:text/plain;charset=utf-8,Parent%20Name%3A%20Mrs.%20Akosua%20Owusu%0APhone%3A%20024%20612%203309%0AStudent%3A%20Kofi%20Owusu%20(Basic%206A)%0AID%20Verified%20by%20Admissions%20Office."
+        }
+      ]
+    },
+    {
+      "id": "stu_2",
+      "name": "Ama Serwaa",
+      "gradeClass": "Basic 5B",
+      "parentName": "Mr. Isaac Serwaa",
+      "parentPhone": "054 881 7742",
+      "totalFees": 1400,
+      "feesPaid": 1400,
+      "feeBalance": 0,
+      "enrolledAt": "2026-11-26T12:27:37.743Z",
+      "documents": [
+        {
+          "id": "doc_stu_2",
+          "title": "Admission & Guardian Form",
+          "docType": "Admission Form",
+          "fileName": "ama_serwaa_admission.txt",
+          "mimeType": "text/plain",
+          "sizeBytes": 168,
+          "uploadedAt": "2026-11-26T12:27:37.743Z",
+          "dataUrl": "data:text/plain;charset=utf-8,Student%3A%20Ama%20Serwaa%0AClass%3A%20Basic%205B%0AGuardian%3A%20Mr.%20Isaac%20Serwaa%20(054%20881%207742)%0AEmergency%20Contact%20Verified."
+        }
+      ]
+    },
+    {
+      "id": "stu_3",
+      "name": "Yaw Frimpong",
+      "gradeClass": "JHS 1A",
+      "parentName": "Madam Beatrice Frimpong",
+      "parentPhone": "027 409 1125",
+      "totalFees": 1800,
+      "feesPaid": 600,
+      "feeBalance": 1200,
+      "enrolledAt": "2026-11-26T12:27:37.743Z",
+      "documents": []
+    }
+  ],
+  "headmasterDocs": [
+    {
+      "id": "hdoc_1",
+      "title": "Term 2 School Fees & MoMo Collection Policy",
+      "category": "Financial",
+      "notes": "All parent MoMo payments go strictly to the Headmaster MoMo line for automated receipting.",
+      "fileName": "term2_momo_policy.txt",
+      "mimeType": "text/plain",
+      "sizeBytes": 240,
+      "uploadedAt": "2026-11-26T12:27:37.743Z",
+      "dataUrl": "data:text/plain;charset=utf-8,OAKRIDGE%20ACADEMY%20%E2%80%94%20HEADMASTER%20OFFICE%0ATerm%202%20MoMo%20Fee%20Policy%0AOfficial%20MoMo%20Number%3A%20024%20555%200199%20(MTN%20MoMo)%0AEvery%20parent%20transfer%20generates%20an%20instant%20notification%20in%20the%20Headmaster%20Control%20Room."
+    },
+    {
+      "id": "hdoc_2",
+      "title": "Daily Break & Closing Bell Circular",
+      "category": "Circular",
+      "notes": "First Break at 09:30, Second Break at 12:00, School Closing Time at 14:30.",
+      "fileName": "daily_bell_circular.txt",
+      "mimeType": "text/plain",
+      "sizeBytes": 215,
+      "uploadedAt": "2026-11-26T12:27:37.743Z",
+      "dataUrl": "data:text/plain;charset=utf-8,DAILY%20SCHOOL%20TIMETABLE%20CIRCULAR%0A07%3A45%20Morning%20Assembly%0A09%3A30%20First%20Break%0A12%3A00%20Second%20Break%0A14%3A30%20Close%20Time%0AAll%20teachers%20must%20conclude%20lessons%20promptly%20at%20the%20bell."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "les_1",
+      "periodTime": "08:00 - 09:30",
+      "classGrade": "Basic 6A",
+      "subject": "Mathematics",
+      "teacherName": "Kwame Mensah",
+      "topic": "Fractions, Percentages & Word Problems",
+      "status": "In Progress"
+    },
+    {
+      "id": "les_2",
+      "periodTime": "09:50 - 12:00",
+      "classGrade": "Basic 5B",
+      "subject": "English Language",
+      "teacherName": "Abena Osei",
+      "topic": "Reading Comprehension & Essay Structure",
+      "status": "Upcoming"
+    },
+    {
+      "id": "les_3",
+      "periodTime": "12:40 - 14:30",
+      "classGrade": "JHS 1A",
+      "subject": "ICT",
+      "teacherName": "Daniel Appiah",
+      "topic": "Spreadsheets & Basic Data Entry",
+      "status": "Upcoming"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "recipientGroup": "All Parents",
+      "recipientCount": 3,
+      "recipientSummary": "All 3 enrolled parents",
+      "channel": "SMS",
+      "subject": "Term 2 Fee Reminder & MoMo Line",
+      "body": "Dear Parents, kindly pay remaining Term 2 fees via MTN MoMo to Headmaster number 024 555 0199 with your child name as reference.",
+      "sentAt": "2026-11-26T12:27:37.743Z",
+      "status": "Delivered"
+    }
+  ],
+  "momoPayments": [
+    {
+      "id": "momo_1",
+      "reference": "MM-2026-410829",
+      "studentId": "stu_1",
+      "studentName": "Kofi Owusu",
+      "gradeClass": "Basic 6A",
+      "parentName": "Mrs. Akosua Owusu",
+      "parentMomoNumber": "024 612 3309",
+      "headmasterMomoNumber": "024 555 0199",
+      "network": "MTN MoMo",
+      "amount": 500,
+      "paidAt": "2026-11-26T12:27:37.743Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "type": "momo_payment",
+      "title": "MoMo School Fees Paid",
+      "message": "Mrs. Akosua Owusu (024 612 3309) paid GHS 500.00 for Kofi Owusu (Basic 6A) to Headmaster MoMo 024 555 0199.",
+      "amount": 500,
+      "studentName": "Kofi Owusu",
+      "parentName": "Mrs. Akosua Owusu",
+      "reference": "MM-2026-410829",
+      "createdAt": "2026-11-26T14:02:37.743Z",
+      "read": false
+    }
+  ]
+}
